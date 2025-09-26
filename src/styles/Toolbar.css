@@ -1,0 +1,96 @@
+.toolbar {
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.text-editor--dark .toolbar {
+  background: #111827;
+  border-bottom-color: #374151;
+}
+
+.button-group {
+  display: flex;
+  gap: 2px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  overflow: hidden;
+  background: white;
+}
+
+.text-editor--dark .button-group {
+  background: #374151;
+  border-color: #4b5563;
+}
+
+.format-button {
+  padding: 8px 12px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+  min-width: 40px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.format-button:last-child {
+  border-right: none;
+}
+
+.format-button:hover {
+  background: #f3f4f6;
+}
+
+.format-button--active {
+  background: #3b82f6;
+  color: white;
+}
+
+.format-button--active:hover {
+  background: #2563eb;
+}
+
+.format-button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.format-button--disabled:hover {
+  background: white;
+}
+
+.text-editor--dark .format-button {
+  background: #374151;
+  color: white;
+  border-right-color: #4b5563;
+}
+
+.text-editor--dark .format-button:hover {
+  background: #4b5563;
+}
+
+.text-editor--dark .format-button--active {
+  background: #60a5fa;
+}
+
+.text-editor--dark .format-button--active:hover {
+  background: #3b82f6;
+}
+
+.text-editor--dark .format-button--disabled:hover {
+  background: #374151;
+}
+
+/* Specific button styles */
+.format-heading1 { font-size: 18px; font-weight: bold; }
+.format-heading2 { font-size: 16px; font-weight: bold; }
+.format-heading3 { font-size: 14px; font-weight: bold; }
+.format-bold { font-weight: bold; }
+.format-italic { font-style: italic; }
+.format-underline { text-decoration: underline; }
+.format-strikethrough { text-decoration: line-through; }

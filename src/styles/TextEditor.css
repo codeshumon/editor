@@ -1,0 +1,127 @@
+.text-editor {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.text-editor--dark {
+  background: #1f2937;
+  border-color: #374151;
+  color: white;
+}
+
+.text-editor--readonly .text-editor__content {
+  background: #f9fafb;
+  cursor: not-allowed;
+}
+
+.text-editor--dark.text-editor--readonly .text-editor__content {
+  background: #111827;
+}
+
+.text-editor__wrapper {
+  position: relative;
+  min-height: inherit;
+}
+
+.text-editor__content {
+  min-height: inherit;
+  padding: 16px;
+  outline: none;
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+  background: transparent;
+}
+
+.text-editor__content:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: -2px;
+}
+
+.text-editor--dark .text-editor__content:focus {
+  outline-color: #60a5fa;
+}
+
+.text-editor__placeholder {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  color: #9ca3af;
+  pointer-events: none;
+  z-index: 1;
+  user-select: none;
+  line-height: 1.6;
+}
+
+.text-editor--dark .text-editor__placeholder {
+  color: #6b7280;
+}
+
+.text-editor__content h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 0.67em 0;
+}
+
+.text-editor__content h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0.83em 0;
+}
+
+.text-editor__content h3 {
+  font-size: 1.17em;
+  font-weight: bold;
+  margin: 1em 0;
+}
+
+.text-editor__content p {
+  margin: 1em 0;
+}
+
+.text-editor__content ul, 
+.text-editor__content ol {
+  margin: 1em 0;
+  padding-left: 2em;
+}
+
+.text-editor__content blockquote {
+  border-left: 4px solid #d1d5db;
+  margin: 1em 0;
+  padding-left: 1em;
+  font-style: italic;
+}
+
+.text-editor__content pre {
+  background: #f3f4f6;
+  padding: 1em;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+}
+
+.text-editor--dark .text-editor__content pre {
+  background: #374151;
+}
+
+.text-editor__content a {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+.text-editor--dark .text-editor__content a {
+  color: #60a5fa;
+}
+
+.text-editor__content {
+  caret-color: #3b82f6;
+}
+
+.text-editor--dark .text-editor__content {
+  caret-color: #60a5fa;
+}
